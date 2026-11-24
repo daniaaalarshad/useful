@@ -73,7 +73,7 @@ export default function RootLayout({ children }) {
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WF2WQDS8"></script>
         <script>
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
+          function gtag(){dataLayer.push(arguments)}
           gtag('js', new Date());
         </script>
       </body>
