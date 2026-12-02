@@ -24,10 +24,12 @@ Open [http://localhost:3000](http://localhost:3000).
 Set your public site URL so canonical links, Open Graph, sitemap, and robots resolve correctly:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://your-domain.com
+NEXT_PUBLIC_SITE_URL=https://www.freeutil.online
 ```
 
-On Vercel, production URL fallback uses `VERCEL_PROJECT_PRODUCTION_URL` when that env var is unset.
+The app defaults to this production domain when `NEXT_PUBLIC_SITE_URL` is unset. Set the same value in the Vercel production environment so deployed metadata always points to the custom domain rather than the Vercel project URL.
+
+Requests to `usefulutil.vercel.app` are permanently redirected to `www.freeutil.online`, preserving the requested path and query string.
 
 ## Adding a tool
 

@@ -1,14 +1,9 @@
-const FALLBACK_SITE_URL = "https://useful.tools";
+const FALLBACK_SITE_URL = "https://www.freeutil.online";
 
 export function getSiteUrl() {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
   if (fromEnv) {
     return fromEnv;
-  }
-
-  const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL?.replace(/\/$/, "");
-  if (vercel) {
-    return vercel.startsWith("http") ? vercel : `https://${vercel}`;
   }
 
   return FALLBACK_SITE_URL;
